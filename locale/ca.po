@@ -327,7 +327,7 @@ msgstr "Resultat recollir albarà de client"
 
 msgctxt "model:stock.picking.shipment.out.scan,name:"
 msgid "Stock Picking Shipment Out Scan"
-msgstr "Escanner recollida albarà de client"
+msgstr "Escaneig durant la recollida de l'albarà de client"
 
 msgctxt "model:stock.scanner.inventory.ask,name:"
 msgid "Stock Scanner Inventory Ask"
@@ -456,3 +456,43 @@ msgstr "Finalitzat"
 msgctxt "wizard_button:stock.scanner.inventory,scan,pick:"
 msgid "Pick"
 msgstr "Recollir"
+
+msgctxt "field:stock.configuration,scanner_on_shipment_internal:"
+msgid "Scanner on InternalShipments?"
+msgstr "Escàner en albarans interns?"
+
+msgctxt "model:ir.model.button,string:shipment_internal_reset_button"
+msgid "Reset Scanned Quantities"
+msgstr "Restableix les quantitats escanejades"
+
+msgctxt "model:ir.model.button,string:shipment_internal_scan_all_button"
+msgid "Scan All"
+msgstr "Escaneja tot"
+
+msgctxt "model:ir.model.button,string:shipment_internal_scan_button"
+msgid "Scan"
+msgstr "Escaneja"
+
+msgctxt "model:stock.picking.shipment.out.ask,string:"
+msgid "Stock Picking Shipment Out Ask"
+msgstr "Inici de la recollida de l'albarà de client"
+
+msgctxt "model:stock.picking.shipment.out.result,string:"
+msgid "Stock Picking Shipment Out Result"
+msgstr "Resultat de la recollida de l'albarà de client"
+
+msgctxt "model:stock.picking.shipment.out.scan,string:"
+msgid "Stock Picking Shipment Out Scan"
+msgstr "Escaneig durant la recollida de l'albarà de client"
+
+msgctxt "model:stock.scanner.inventory.ask,string:"
+msgid "Stock Scanner Inventory Ask"
+msgstr "Inici de l'escaneig de l'inventari"
+
+msgctxt "model:stock.scanner.inventory.result,string:"
+msgid "Stock Scanner Inventory Result"
+msgstr "Resultat de l'inventari amb escàner"
+
+msgctxt "model:stock.scanner.inventory.scan,string:"
+msgid "Stock Scanner Inventory Scan"
+msgstr "Escaneig de l'inventari"
