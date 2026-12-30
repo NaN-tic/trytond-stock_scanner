@@ -272,7 +272,7 @@ msgstr ""
 
 msgctxt "model:ir.model.button,string:shipment_in_reset_button"
 msgid "Reset Scanned Quantities"
-msgstr "Reestablecer cantidad escaneada"
+msgstr "Restablecer las cantidades escaneadas"
 
 msgctxt "model:ir.model.button,string:shipment_in_scan_all_button"
 msgid "Scan All"
@@ -284,11 +284,11 @@ msgstr "Escanear"
 
 msgctxt "model:ir.model.button,string:shipment_out_reset_button"
 msgid "Reset Scanned Quantities"
-msgstr "Reestablecer cantidad escaneada"
+msgstr "Restablecer las cantidades escaneadas"
 
 msgctxt "model:ir.model.button,string:shipment_out_return_reset_button"
 msgid "Reset Scanned Quantities"
-msgstr "Reestablecer cantidad escaneada"
+msgstr "Restablecer las cantidades escaneadas"
 
 msgctxt "model:ir.model.button,string:shipment_out_return_scan_all_button"
 msgid "Scan All"
@@ -384,7 +384,7 @@ msgstr "Escanear"
 
 msgctxt "view:stock.shipment.out.return:"
 msgid "Reset Scanned Quantities"
-msgstr "Reestablecer cantidad escaneada"
+msgstr "Restablecer las cantidades escaneadas"
 
 msgctxt "view:stock.shipment.out.return:"
 msgid "Scan"
@@ -396,7 +396,7 @@ msgstr "Escanear todo"
 
 msgctxt "view:stock.shipment.out:"
 msgid "Reset Scanned Quantities"
-msgstr "Reestablecer cantidad escaneada"
+msgstr "Restablecer las cantidades escaneadas"
 
 msgctxt "view:stock.shipment.out:"
 msgid "Scan"
@@ -457,3 +457,43 @@ msgstr "Finalizar"
 msgctxt "wizard_button:stock.scanner.inventory,scan,pick:"
 msgid "Pick"
 msgstr "Recoger"
+
+msgctxt "field:stock.configuration,scanner_on_shipment_internal:"
+msgid "Scanner on InternalShipments?"
+msgstr "¿Escáner en albaranes internos?"
+
+msgctxt "model:ir.model.button,string:shipment_internal_reset_button"
+msgid "Reset Scanned Quantities"
+msgstr "Restablecer las cantidades escaneadas"
+
+msgctxt "model:ir.model.button,string:shipment_internal_scan_all_button"
+msgid "Scan All"
+msgstr "Escanear todo"
+
+msgctxt "model:ir.model.button,string:shipment_internal_scan_button"
+msgid "Scan"
+msgstr "Escanear"
+
+msgctxt "model:stock.picking.shipment.out.ask,string:"
+msgid "Stock Picking Shipment Out Ask"
+msgstr "Inicio de la recogida del albarán de cliente"
+
+msgctxt "model:stock.picking.shipment.out.result,string:"
+msgid "Stock Picking Shipment Out Result"
+msgstr "Resultado de la recogida del albarán de cliente"
+
+msgctxt "model:stock.picking.shipment.out.scan,string:"
+msgid "Stock Picking Shipment Out Scan"
+msgstr "Escaneo durante la recogida del albarán de cliente"
+
+msgctxt "model:stock.scanner.inventory.ask,string:"
+msgid "Stock Scanner Inventory Ask"
+msgstr "Inicio del escaneo del inventario"
+
+msgctxt "model:stock.scanner.inventory.result,string:"
+msgid "Stock Scanner Inventory Result"
+msgstr "Resultado del inventario con escáner"
+
+msgctxt "model:stock.scanner.inventory.scan,string:"
+msgid "Stock Scanner Inventory Scan"
+msgstr "Escaneo del inventario"
